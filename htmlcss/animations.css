@@ -1,0 +1,32 @@
+.box {
+    background-color: red;
+    width: 100px;
+    height: 210px;
+   animation: flicker 1s infinite;
+}
+
+
+  
+
+
+@keyframes flicker {
+  0% {
+    opacity: 1;
+  }
+
+  25% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  75% {
+    opacity: 0.2;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
